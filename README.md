@@ -33,3 +33,5 @@ Los archivos no coinciden en el número de respuestas: el informe indica 21, per
 - **Herramienta de IA:** Copilot, asistente de IA integrado en VS Code.
 - **Uso:** apoyo para estructurar y redactar este README y organizar los archivos del repositorio.
 - **Revisión del equipo:** [Indicar qué revisó el equipo]. En particular, comprobad la discrepancia entre el informe, el CSV y la gráfica, además de revisar el texto y los enlaces antes de entregar.
+
+Hecho por : Carmen Montaño Ruiz, Marta Cavillas Garcia, Carlota Cordon Perez, Daniel Cabañas Galisteo
